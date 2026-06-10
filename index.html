@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Nano - Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+<div id="dashboard" class="screen">
+    
+        
+     
+
+    <div class="nav">
+
+    <span class="brand">QUIZ</span>
+
+    <div class="toggle" onclick="toggleMenu()">☰</div>
+
+    <div class="nav-links" id="navLinks">
+        <a href="#">Home</a>
+
+        <a href="#" onclick="showQuiz('html')">
+            HTML Quiz
+        </a>
+
+        <a href="#" onclick="showQuiz('css')">
+            CSS Quiz
+        </a>
+
+        <a href="#" onclick="showQuiz('js')">
+            JavaScript Quiz
+        </a>
+
+        <button class="start-nav-btn"
+            onclick="showQuiz('mixed')">
+            Start Quiz
+        </button>
+    </div>
+
+</div>
+
+
+    <div class="hero">
+        <h1>Quiz Challenge</h1>
+        <p>Test your knowledge across core web technologies.<br>
+           Unlock achievements and track your learning progress.<br>
+           New challenges are added regularly to expand your skills.</p>
+    </div>
+
+    <div class="quiz-cards">
+        <div class="card">
+            <h3>HTML Quiz</h3>
+            <button class="start-btn" onclick="showQuiz('html')">Start Quiz</button>
+        </div>
+        <div class="card featured">
+            <h3>CSS Quiz</h3>
+            <small>Layouts, Flexbox, Grid</small>
+            <button class="start-btn" onclick="showQuiz('css')">Start Quiz</button>
+        </div>
+        <div class="card">
+            <h3>Java Quiz</h3>
+            <button class="start-btn" onclick="showQuiz('js')">Start Quiz</button>
+        </div>
+    </div>
+
+    <div class="performers">
+        <h2>Top Performers</h2>
+        <div class="performer-list">
+            <div class="performer">
+                <div class="avatar">👩</div>
+                <div class="stars">⭐⭐⭐</div>
+                <p><strong>Java Mastery: Ali Khan</strong></p>
+                <small>CSS: 99% / JS: 98%</small>
+            </div>
+            <div class="performer">
+                <div class="avatar">👨</div>
+                <div class="stars">⭐⭐⭐</div>
+                <p><strong>CSS Star: Sara Ahmed</strong></p>
+                <small>CSS: 99% / HTML: 98%</small>
+            </div>
+            <div class="performer">
+                <div class="avatar">👨🏾</div>
+                <div class="stars">⭐⭐⭐</div>
+                <p><strong>Top Achiever: Usman Ali</strong></p>
+                <small>HTML: 99% / CSS: 97%</small>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<div id="quizScreen" class="screen hidden">
+    <div class="quiz-container">
+
+        <div class="quiz-header">
+            <button class="back-btn" onclick="goBack()">← Back</button>
+            <h1 id="quizTitle">Quiz</h1>
+            <div class="timer-box">⏱ <span id="timer">10:00</span></div>
+        </div>
+
+        <div class="score-board">
+            Score: <span id="score">0</span> / 100
+        </div>
+
+        <div id="questionsArea"></div>
+
+        <button id="submitBtn" onclick="checkAnswer()">Submit Quiz</button>
+    </div>
+</div>
+<footer class="footer">
+
+    <h3>Quiz Nano</h3>
+
+    <p>Email: basheerboss123@gmail.com</p>
+
+    <p>Phone: 03008978021</p>
+
+    <p>© 2026 Quiz Nano - All Rights Reserved</p>
+
+</footer>
+
+
+<script src="app.js"></script>
+
+</body>
+</html>
